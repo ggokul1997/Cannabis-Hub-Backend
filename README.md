@@ -23,8 +23,7 @@
    - Create/update `.env` file in the backend directory
    - Add your MongoDB URI and JWT secret:
      ```
-     MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/cannabis-db
-     JWT_SECRET=your_super_secret_jwt_key_here
+  
      PORT=5000
      NODE_ENV=development
      ```
